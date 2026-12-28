@@ -7,9 +7,7 @@
 **Custom FreeRTOS firmware for the F.Audio T3D** — a complete music player written from scratch
 for the NXP i.MX RT1052, replacing the stock UI entirely.
 
-![Boot](gifs/boot.gif)
 
-*Splash to library: ~0.5 seconds, measured frame by frame.*
 
 </div>
 
@@ -37,41 +35,6 @@ no documentation. So we reverse engineered it the slow way:
    verified on real hardware, not in a simulator.
 
 No source code is published. Releases are binaries only.
-
----
-
-## In motion
-
-| Library → Now Playing | Synced lyrics | Queue scroll | Search |
-|---|---|---|---|
-| ![Library](gifs/library-to-now-playing.gif) | ![Lyrics](gifs/synced-lyrics.gif) | ![Queue](gifs/queue-scroll.gif) | ![Search](gifs/search-typing.gif) |
-
-## Screenshots
-
-| Library | Songs | Collections | Queue |
-|---|---|---|---|
-| ![Library](screenshots/01-library.png) | ![Songs](screenshots/02-songs.png) | ![Collections](screenshots/21-collections.png) | ![Queue](screenshots/04-queue.png) |
-
-| Now Playing | Now Playing (full-bleed art) | No embedded artwork | Spectrum |
-|---|---|---|---|
-| ![Now Playing](screenshots/18-now-playing-505.png) | ![Full-bleed](screenshots/17-now-playing-fullbleed.png) | ![No art](screenshots/08-now-playing-no-art.png) | ![Spectrum](screenshots/16-spectrum.png) |
-
-| Search | Search results | Artists | Track info |
-|---|---|---|---|
-| ![Search](screenshots/22-search-keyboard.png) | ![Results](screenshots/06-search-results.png) | ![Artists](screenshots/03-artists.png) | ![Track info](screenshots/15-track-info.png) |
-
-### Lyrics in five scripts
-
-Synced lyrics render English, Arabic (right-to-left), Devanagari, Spanish and Turkish
-diacritics — on a 240×320 screen driven by a microcontroller.
-
-| English | Arabic | Devanagari | Spanish | Turkish |
-|---|---|---|---|---|
-| ![English](screenshots/19-lyrics-english.png) | ![Arabic](screenshots/23-lyrics-arabic.png) | ![Devanagari](screenshots/20-lyrics-devanagari.png) | ![Spanish](screenshots/24-lyrics-spanish.png) | ![Turkish](screenshots/25-lyrics-turkish.png) |
-
-| Display settings | Playback settings | About |
-|---|---|---|
-| ![Display](screenshots/12-display-settings.png) | ![Playback](screenshots/13-playback-settings.png) | ![About](screenshots/14-about.png) |
 
 ---
 
@@ -186,13 +149,6 @@ to rewriting the full NPG — ask the maintainer for the matching app-only image
 
 ### Bootloader / startup screen
 
-<div align="center">
-
-![MEOW startup screen](screenshots/26-bootloader-startup.png)
-
-*The MEOW startup screen. Splash to library takes about 0.5 seconds.*
-
-</div>
 
 ### Enter V37 recovery
 
