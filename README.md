@@ -7,6 +7,10 @@
 **Custom FreeRTOS firmware for the F.Audio T3D** — a complete music player written from scratch
 for the NXP i.MX RT1052, replacing the stock UI entirely.
 
+![Boot](gifs/boot.gif)
+
+*Splash to library: ~0.5 seconds, measured frame by frame.*
+
 
 
 </div>
@@ -35,6 +39,27 @@ no documentation. So we reverse engineered it the slow way:
    verified on real hardware, not in a simulator.
 
 No source code is published. Releases are binaries only.
+
+---
+
+## Screenshots
+
+| Now Playing | Collections | Search | Settings |
+|---|---|---|---|
+| ![Now Playing](screenshots/now-playing.png) | ![Collections](screenshots/collections.png) | ![Search](screenshots/search.png) | ![Settings](screenshots/settings.png) |
+
+### Lyrics in five scripts
+
+Synced lyrics render English, Arabic (right-to-left), Devanagari, Spanish and Turkish
+diacritics — on a 240×320 screen driven by a microcontroller.
+
+| English | Arabic | Devanagari | Spanish | Turkish |
+|---|---|---|---|---|
+| ![English](screenshots/lyrics-english.png) | ![Arabic](screenshots/lyrics-arabic.png) | ![Devanagari](screenshots/lyrics-devanagari.png) | ![Spanish](screenshots/lyrics-spanish.png) | ![Turkish](screenshots/lyrics-turkish.png) |
+
+| Powering off | Goodbye | Recovery V37 |
+|---|---|---|
+| ![Powering off](screenshots/powering-off.png) | ![Goodbye](screenshots/goodbye.png) | ![Recovery V37](screenshots/recovery-v37.png) |
 
 ---
 
