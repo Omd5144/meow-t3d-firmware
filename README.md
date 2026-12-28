@@ -184,17 +184,58 @@ The custom player has no stock NPG updater; the stock menu is the intended first
 path. If you already run a corrected V37 install, an app-only UF2 update is preferable
 to rewriting the full NPG — ask the maintainer for the matching app-only image.
 
-### Recovery (V37 already installed)
+### Bootloader / startup screen
 
-If the player misbehaves after a successful V37 install, enter recovery with the
-button combination for your build, connect USB, and copy a UF2 image
-(app update or the stock-restore UF2) to the recovery drive. Let it finish and reboot
-on its own; do not unplug mid-write.
+<div align="center">
+
+![MEOW startup screen](screenshots/26-bootloader-startup.png)
+
+*The MEOW startup screen. Splash to library takes about 0.5 seconds.*
+
+</div>
+
+### Enter V37 recovery
+
+This path is for a player on which the **corrected V37 recovery is already installed**.
+
+1. Turn the player **fully off**, not merely screen-off. Use the normal shutdown.
+2. Hold the physical **NEXT + PREVIOUS** track buttons together and press **POWER**
+   to start the player. Keep the track buttons held during startup until recovery begins.
+3. Connect a known-good USB data cable to your computer. The recovery interface
+   enumerates as **T3D Recovery** with the volume label **T3DRECOV**.
+   Release the held buttons once recovery is established.
+4. The recovery display shows connection and transfer progress. If the display is
+   dark but the correct recovery drive appears, the drive is the important
+   confirmation. If the normal music library appears instead, or no drive appears,
+   recovery is not established; do not copy files to any unrelated USB drive.
+
+The drive is a small virtual update volume, not your music SD card. **Never format
+it**, run filesystem repair, create partitions, use a raw imaging tool, or drag the
+NPG onto it. UF2 images only.
 
 ### Going back to stock
 
-Enter V37 recovery and copy `meow-t3d-stock-v6.8-v37-restore.uf2` to the recovery
-drive. This restores the stock player while keeping V37 recovery available.
+1. Verify the stock-return UF2's SHA-256 again on the PC.
+2. Enter recovery as above. Confirm the volume label is **T3DRECOV**.
+3. Copy `meow-t3d-stock-v6.8-v37-restore.uf2` onto that virtual drive **once**,
+   as an ordinary file.
+4. Wait patiently. Copy progress may pause while flash sectors are compared, erased,
+   programmed and verified. A completed progress bar on the PC is not sufficient;
+   wait for recovery's own completion. Do not eject or pull the cable mid-copy.
+5. On success, recovery displays **DONE**, disconnects the drive by itself, and
+   reboots (or asks for a manual power cycle after DONE). Release NEXT/PREV so the
+   next boot selects the main app.
+6. The stock v6.8 player should now boot. V37 recovery remains installed;
+   NEXT + PREVIOUS + POWER still enters it.
+
+If a copy is rejected or interrupted: if the drive stays mounted after the PC says
+copying finished, recovery did not accept or finish the transfer; check the exact
+hash and recovery version, then copy the same verified UF2 again. If the cable was
+pulled mid-transfer and the unit still enters V37 recovery, re-enter and copy the
+entire verified file once more. If the recovery drive never appears, do not format
+anything or try unrelated firmware files. A dark screen with no USB device after a
+failed first-time NPG install is a different class of failure; a UF2 cannot repair
+a non-running recovery bootloader.
 
 ---
 
